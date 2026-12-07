@@ -1,19 +1,109 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <channel>
-        <title><![CDATA[সময়ের আলো – মতামত (error fallback)]]></title>
-        <description><![CDATA[RSS ফিড স্ক্র্যাপ করা সম্ভব হয়নি]]></description>
+        <title><![CDATA[সময়ের আলো – মতামত]]></title>
+        <description><![CDATA[সময়ের আলো-র সর্বশেষ মতামত নিবন্ধ]]></description>
         <link>https://www.shomoyeralo.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 07 Dec 2026 09:08:02 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 23:25:06 GMT</lastBuildDate>
         <atom:link href="https://www.shomoyeralo.com/menu/295" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 07 Dec 2026 09:08:02 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
         <language><![CDATA[bn]]></language>
         <item>
-            <title><![CDATA[ফিড তৈরি ব্যর্থ হয়েছে]]></title>
-            <description><![CDATA[স্ক্র্যাপিংয়ের সময় একটি ত্রুটি ঘটেছে।]]></description>
-            <link>https://www.shomoyeralo.com/menu/295</link>
-            <guid isPermaLink="true">https://www.shomoyeralo.com/menu/295</guid>
-            <pubDate>Mon, 07 Dec 2026 09:08:02 GMT</pubDate>
+            <title><![CDATA[বাসযোগ্য ঢাকা নগরী কী কেবলই অলীক কল্পনা?]]></title>
+            <description><![CDATA[ঢাকা কি কোনোদিন সত্যিকার অর্থে বাসযোগ্য নগরী হয়ে উঠবে? প্রশ্নটি এখন আর নিছক নগর-পরিকল্পনাবিদদের আলোচনার বিষয় নয়; এটি রাজধানীর প্রায় প্রতিটি বাসিন্দার প্রতিদিনের জীবনযাপনের সঙ্গে জড়িয়ে থাকা এক]]></description>
+            <link>https://www.shomoyeralo.com/news/400184</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/400184</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[শ্রমিকের মজুরি বাড়ল/ পোশাক খাতের বাড়তি ব্যয়ের চাপ সামলাতে প্রয়োজন সমন্বিত উদ্যোগ]]></title>
+            <link>https://www.shomoyeralo.com/news/400075</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/400075</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[বিজয়ের কাব্যে কালুরঘাট, ‘জেড ফোর্স’ ও রাষ্ট্রগঠনের ইতিহাস]]></title>
+            <link>https://www.shomoyeralo.com/news/400070</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/400070</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[হাতিছড়া হত্যাকাণ্ড, সীমান্তের নিরাপত্তা, পাহাড়ের শান্তি]]></title>
+            <link>https://www.shomoyeralo.com/news/400069</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/400069</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[রেল নেটওয়ার্ক বাড়ুক, কমুক সড়কের চাপ]]></title>
+            <link>https://www.shomoyeralo.com/news/400068</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/400068</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[পার্বত্য চট্টগ্রাম : নৈসর্গিক সৌন্দর্যে বারুদের গন্ধ]]></title>
+            <link>https://www.shomoyeralo.com/news/399869</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/399869</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[জাতীয় নিরাপত্তার প্রশ্নে কোনো ছাড় নয়]]></title>
+            <link>https://www.shomoyeralo.com/news/399867</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/399867</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[পাহাড়ের বুকে আবারও রক্তক্ষরণ]]></title>
+            <link>https://www.shomoyeralo.com/news/399865</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/399865</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[সশস্ত্র তৎপরতায় হুমকির মুখে পাহাড়ের শান্তি/ পাহাড়ে সন্ত্রাসের শিকড় উপড়ে ফেলতে হবে]]></title>
+            <link>https://www.shomoyeralo.com/news/399859</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/399859</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[বাণিজ্য ঘাটতি কমাতে রফতানি পণ্যে বৈচিত্র্য আনতে হবে]]></title>
+            <link>https://www.shomoyeralo.com/news/399688</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/399688</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[জলবায়ু সংকট : সবচেয়ে বড় মূল্য দিচ্ছে শিশুরা]]></title>
+            <link>https://www.shomoyeralo.com/news/399679</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/399679</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[রাষ্ট্র পরিচালনায় তারুণ্যের প্রত্যাশা]]></title>
+            <link>https://www.shomoyeralo.com/news/399506</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/399506</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[প্রতিবন্ধীরা সমাজের বোঝা নন, উন্নয়নের অংশীদার]]></title>
+            <link>https://www.shomoyeralo.com/news/399505</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/399505</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[কর্মকর্তাদের বাধ্যতামূলক অবসর/ রাজনৈতিক প্রভাবমুক্ত হোক প্রশাসন]]></title>
+            <link>https://www.shomoyeralo.com/news/399503</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/399503</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[দেশটা সবার, এখন সময় অর্থনীতি গতিশীল করার]]></title>
+            <link>https://www.shomoyeralo.com/news/399380</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/399380</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[দেশে সর্ববৃহৎ স্বর্ণের পেস্টের চালান/ চোরাচালানের শিকড় খুঁজে বের করতে হবে]]></title>
+            <link>https://www.shomoyeralo.com/news/399378</link>
+            <guid isPermaLink="true">https://www.shomoyeralo.com/news/399378</guid>
+            <pubDate>Mon, 07 Dec 2026 23:25:06 GMT</pubDate>
         </item>
     </channel>
 </rss>
